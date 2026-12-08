@@ -560,9 +560,9 @@ if (hasGsap) {
 
     // pointer depth on the hero film
     if (finePointer) {
-      const mx = gsap.quickTo('.hero-media', 'x', { duration: 1.2, ease: 'power3.out' });
-      const my = gsap.quickTo('.hero-media', 'y', { duration: 1.2, ease: 'power3.out' });
-      hero.addEventListener('pointermove', () => { mx(-mouse.x * 16); my(mouse.y * 10); });
+      // the film itself stays still (moving it would crop or expose its edges); the text floats a little
+      const mx = gsap.quickTo('.hero-copy', 'x', { duration: 1.2, ease: 'power3.out' });
+      hero.addEventListener('pointermove', () => { mx(mouse.x * 10); });
     }
   }
 
