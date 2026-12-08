@@ -337,7 +337,9 @@ body::after {
 .cc-floor { position: absolute; left: 50%; bottom: -30px; width: 340px; height: 70px; transform: translateX(-50%); border-radius: 50%; background: radial-gradient(closest-side, rgba(60, 20, 5, .45), transparent); }
 
 .foot { position: relative; z-index: 2; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px 24px; padding: 22px var(--pad); background: #7d3317; color: rgba(251, 247, 241, .75); font-size: 11px; letter-spacing: .12em; text-transform: uppercase; }
-.to-top:hover { color: var(--paper); }
+.to-top:hover, .foot-links a:hover { color: var(--paper); }
+.foot-links { display: flex; gap: 22px; }
+.foot-links a { transition: color .3s; }
 
 /* JS-only initial states (nothing hides if scripts fail) */
 .js-anim .ha { opacity: 0; }
