@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zuhaib Abdul Wahid — Software Developer Portfolio</title>
+<meta name="description" content="Portfolio of Zuhaib Abdul Wahid, Website Developer — PHP, WordPress, Laravel, Shopify, Front-End, Technical SEO and Claude Code. Karachi, Pakistan.">
+<meta name="theme-color" content="#b3532d">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="preload" as="image" href="assets/character.png">
+<script type="importmap">
+{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js" } }
+</script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js" defer></script>
+</head>
+<body class="locked">
+
+<!-- ================= LOADING SCREEN ================= -->
+<div id="loader" role="status" aria-label="Loading portfolio">
+  <div class="ld-stage">
+    <span class="ld-floor"></span>
+    <img class="ld-char" src="assets/character.png" alt="3D character of Zuhaib Abdul Wahid">
+  </div>
+  <div class="ld-meta">
+    <p class="ld-name">Zuhaib Abdul Wahid</p>
+    <p class="ld-role mono">// Software Developer</p>
+  </div>
+  <p class="ld-count"><span id="pct">0</span><small>%</small></p>
+  <span class="ld-bar"><i></i></span>
+</div>
+
+<!-- ================= ZIPPER INTRO ================= -->
+<div id="intro" aria-label="Intro: pull the zipper down to open the portfolio">
+  <div id="flap" class="flap">
+    <canvas id="fluid" aria-hidden="true"></canvas>
+    <p class="intro-name"><span class="mono">// portfolio</span>Zuhaib Abdul Wahid</p>
+    <p class="intro-voice mono"><span class="spk" aria-hidden="true"></span>Turn your sound on — I’ll introduce myself</p>
+  </div>
+  <svg id="zip" aria-hidden="true">
+    <path id="teethL" class="teeth"/><path id="teethR" class="teeth"/>
+    <path id="teethC1" class="teeth"/><path id="teethC2" class="teeth"/>
+  </svg>
+  <button id="pull" type="button" aria-label="Pull the zipper down to open the portfolio">
+    <span class="slider"></span><span class="ring"></span>
+    <span class="hanger"><img class="hang-person" src="assets/character.png" alt=""></span>
+  </button>
+  <p class="intro-hint mono"><span>Pull me down</span><i>↓</i></p>
+</div>
+
+<div class="cursor" aria-hidden="true"><span class="c-dot"></span><span class="c-ring"></span></div>
+
+<!-- ================= NAV ================= -->
+<header class="nav" data-theme="hero">
+  <a class="brand" href="#home" aria-label="Zuhaib Abdul Wahid — home"><i></i>Zuhaib Abdul Wahid</a>
+  <nav class="links" aria-label="Main">
+    <a href="#about">About</a>
+    <a href="#experience">Experience</a>
+    <a href="#projects">Highlights</a>
+    <a href="#what">Skills</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <a class="nav-cv" href="assets/Zuhaib-Abdul-Wahid-Web-Developer-Resume.pdf" target="_blank" rel="noopener">Résumé <span>↗</span></a>
+  <button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+</header>
+
+<main>
+  <!-- ================= HERO ================= -->
+  <!-- data-voice-file: leave empty to use the browser's voice, or set to a recording such as "assets/intro-voice.mp3" -->
+  <section id="home" class="hero" data-voice-file="">
+    <div class="hero-stage">
+      <div class="hero-media" aria-hidden="true">
+        <video class="hv is-on" src="assets/hero.mp4" poster="assets/hero-poster.jpg" muted playsinline autoplay preload="auto"></video>
+        <video class="hv" src="assets/hero.mp4" muted playsinline preload="auto"></video>
+      </div>
+      <div class="hero-wash" aria-hidden="true"></div>
+    </div>
+
+    <div class="hero-copy">
+      <p class="kicker mono ha">// Software Developer</p>
+      <h1 class="hero-name"><span class="hn">Zuhaib</span><span class="sr-only"> Abdul Wahid</span></h1>
+      <p class="hero-line ha">Building and maintaining <em>production</em> websites.</p>
+      <p class="hero-sub ha">Website Developer | PHP · WordPress · Laravel · Shopify · Front-End · Technical SEO · Claude Code</p>
+      <div class="hero-meta mono ha">
+        <span><b>7+</b> Years</span>
+        <span>Karachi, Pakistan</span>
+      </div>
+      <div class="cta ha">
+        <a class="btn btn-light magnetic" href="#projects"><span>View Highlights</span><b>↘</b></a>
+        <a class="btn btn-line magnetic" href="assets/Zuhaib-Abdul-Wahid-Web-Developer-Resume.pdf" target="_blank" rel="noopener"><span>Download CV</span><b>↗</b></a>
+      </div>
+    </div>
+
+    <div class="hero-ui">
+      <button class="voice ha" type="button" aria-pressed="false">
+        <span class="v-bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+        <span class="v-label mono">Play voice intro</span>
+      </button>
+      <p class="scroll-cue mono ha"><span></span>Scroll</p>
+    </div>
+  </section>
+
+  <!-- ================= ABOUT ================= -->
+  <section id="about" class="sheet about" data-theme="light">
+    <p class="label mono rv">(01) — About Me</p>
+    <h2 class="statement split">Experienced in translating designs and business requirements into <em>responsive, functional websites</em> and internal tools.</h2>
+
+    <div class="about-grid">
+      <figure class="portrait tilt">
+        <div class="t-in">
+          <img src="assets/zuhaib.jpg" alt="Zuhaib Abdul Wahid" loading="lazy">
+          <span class="glare"></span>
+        </div>
+        <figcaption class="mono">Zuhaib Abdul Wahid — Karachi, Pakistan</figcaption>
+      </figure>
+
+      <div class="about-copy">
+        <p class="about-text rv"><strong>Web Developer with 7+ years of hands-on experience building and maintaining production websites</strong> across WordPress, Laravel, Shopify, PHP, front-end development, e-commerce, technical SEO, performance optimization, and custom web solutions. Experienced in translating designs and business requirements into responsive, functional websites and internal tools, with recent hands-on use of Claude Code, OpenAI Codex, and other AI coding assistants to accelerate implementation, debugging, iteration, and development productivity.</p>
+
+        <div class="stats">
+          <div class="stat rv"><p><b data-count="7">7</b><i>+</i></p><span class="mono">Years of hands-on experience</span></div>
+          <div class="stat rv"><p><b data-count="7">7</b></p><span class="mono">Selected projects</span></div>
+          <div class="stat rv"><p><b data-count="12">12</b></p><span class="mono">Core capabilities</span></div>
+        </div>
+
+        <div class="chip-group rv">
+          <p class="mono">Stack</p>
+          <ul class="chips"><li>PHP</li><li>Laravel</li><li>WordPress</li><li>Shopify</li><li>JavaScript</li><li>MySQL</li><li>Claude Code</li></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= EXPERIENCE ================= -->
+  <section id="experience" class="sheet exp" data-theme="light">
+    <header class="sec-head">
+      <p class="label mono rv">(02) — Work Experience</p>
+      <h2 class="sec-title split">Where I’ve worked</h2>
+    </header>
+
+    <ol class="jobs">
+      <li class="job">
+        <p class="job-date mono">Dec 2021 – Present</p>
+        <div class="job-main">
+          <h3>Software Developer</h3>
+          <p class="job-org mono">East River Digital — Karachi, Pakistan</p>
+          <p class="job-lead"><b>Software &amp; Website Development with Production Delivery.</b> Building and maintaining client-facing websites and custom web solutions across CMS, e-commerce, front-end, back-end, performance, SEO, security, and ongoing maintenance.</p>
+          <ul class="job-list">
+            <li>Developed Shopify stores through custom theme development, store setup, app integration, responsive layouts, and ongoing enhancements.</li>
+            <li>Built responsive, pixel-accurate front-end interfaces using HTML5, CSS3, JavaScript, jQuery, and Bootstrap.</li>
+            <li>Developed custom PHP functionality and managed MySQL/MSSQL databases for bespoke website requirements and business workflows.</li>
+            <li>Delivered WordPress websites through custom theme development, theme/plugin customization, dynamic page development, and full-site builds.</li>
+            <li>Improved website speed and Core Web Vitals through caching, image optimization, code cleanup, responsive fixes, and SEO-friendly structure.</li>
+            <li>Performed website security and maintenance including malware/virus scanning, remediation, updates, troubleshooting, and recurring support.</li>
+            <li>Use Claude Code, OpenAI Codex, and other AI coding assistants to accelerate implementation, debugging, code iteration, and repetitive development work.</li>
+          </ul>
+        </div>
+      </li>
+
+      <li class="job">
+        <p class="job-date mono">Jul 2019 – Dec 2021</p>
+        <div class="job-main">
+          <h3>SEO + Website Developer</h3>
+          <p class="job-org mono">Symits — Karachi, Pakistan</p>
+          <ul class="job-list">
+            <li>Developed and modified WordPress and custom PHP websites, covering front-end presentation and back-end functionality.</li>
+            <li>Customized WordPress themes/plugins and implemented responsive layouts using HTML5, CSS3, JavaScript, jQuery, and Bootstrap.</li>
+            <li>Performed technical SEO and website optimization including schema/structured data, metadata, sitemap and robots.txt updates, page-speed improvements, and content structure.</li>
+            <li>Diagnosed website issues, removed malware/virus infections, fixed responsiveness and functionality problems, and maintained client websites.</li>
+          </ul>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+  <!-- ================= HIGHLIGHTS (dark, 3D) ================= -->
+  <section id="projects" class="work" data-theme="dark">
+    <div class="work-pin">
+      <header class="sec-head">
+        <p class="label mono rv">(03) — Highlights · Selected Projects</p>
+        <h2 class="sec-title split">Things I’ve built</h2>
+      </header>
+
+      <div class="work-grid">
+        <div class="work-viz">
+          <canvas id="bars" aria-hidden="true"></canvas>
+          <ol class="work-index mono" aria-label="Projects">
+            <li><button type="button" data-i="0" class="is-active"><i>01</i>AiGenics</button></li>
+            <li><button type="button" data-i="1"><i>02</i>Pakistan &amp; Counting</button></li>
+            <li><button type="button" data-i="2"><i>03</i>Raffles Design Institute Riyadh</button></li>
+            <li><button type="button" data-i="3"><i>04</i>Solution105</button></li>
+            <li><button type="button" data-i="4"><i>05</i>Al Moallim</button></li>
+            <li><button type="button" data-i="5"><i>06</i>Quality Patches</button></li>
+            <li><button type="button" data-i="6"><i>07</i>The Hive</button></li>
+          </ol>
+        </div>
+
+        <div class="work-detail" aria-live="polite">
+          <article class="proj is-active" data-i="0">
+            <p class="proj-num mono">01 / 07</p>
+            <h3>AiGenics</h3>
+            <p class="proj-type mono">AI Solutions Company Website</p>
+            <p>Built the corporate WordPress website for a custom AI and intelligent-automation company serving banks and large corporations, including services and TradeComply product pages, research &amp; insights and blog sections, company, careers, and request-a-demo/contact pages. Used Claude alongside hands-on WordPress expertise to accelerate design implementation, development, and iteration.</p>
+            <ul>
+              <li><b>Speed &amp; Performance Optimization:</b> Improved page-load speed, overall site performance, and user experience across devices.</li>
+              <li><b>Technical SEO:</b> Built with a technical-SEO-first approach covering site structure, crawlability, indexing, and performance.</li>
+              <li><b>Performance-Oriented Build:</b> Delivered a fast, fully responsive website following SEO and web-performance best practices.</li>
+            </ul>
+            <a class="proj-link" href="https://aigenics.ai/" target="_blank" rel="noopener">Visit aigenics.ai <span>↗</span></a>
+          </article>
+
+          <article class="proj" data-i="1">
+            <p class="proj-num mono">02 / 07</p>
+            <h3>Pakistan &amp; Counting</h3>
+            <p class="proj-type mono">Website, Admin Panel &amp; Business Portal</p>
+            <p>Developed the website in Core PHP for a data-driven platform covering Pakistan’s economy, industry reports, explainers, podcasts, webinars, and digital resources. Built a separate custom admin panel through which all site content, including webinars, decks, categories, and other sections, is managed dynamically, plus an internal portal giving the business centralized control over website orders (viewing, accepting, updating, and managing order information). Used Claude alongside hands-on PHP expertise to accelerate implementation and iteration.</p>
+            <ul>
+              <li><b>Speed &amp; Performance Optimization:</b> Optimized page-load speed and site performance for a content-heavy platform, improving user experience.</li>
+              <li><b>Technical SEO:</b> Engineered a clean, crawlable site structure with strong indexing and search-engine visibility in mind.</li>
+              <li><b>Performance-Oriented Build:</b> Built a fast, responsive custom-coded website aligned with SEO best practices.</li>
+            </ul>
+            <a class="proj-link" href="https://pakistanandcounting.com/" target="_blank" rel="noopener">Visit pakistanandcounting.com <span>↗</span></a>
+          </article>
+
+          <article class="proj" data-i="2">
+            <p class="proj-num mono">03 / 07</p>
+            <h3>Raffles Design Institute Riyadh</h3>
+            <p class="proj-type mono">Website Design, Development &amp; Security</p>
+            <p>Designed the entire website from scratch with no client-provided designs or layouts, presented the concepts for client approval, and implemented them as a fully functional WordPress platform, migrating the previous static HTML/CSS/JavaScript site. Configured all forms, email integrations, and related functionality. Strengthened website security in response to repeated hacking attempts, implementing hardening measures to protect the site and its data.</p>
+            <a class="proj-link" href="https://rafflesksa.com/" target="_blank" rel="noopener">Visit rafflesksa.com <span>↗</span></a>
+          </article>
+
+          <article class="proj" data-i="3">
+            <p class="proj-num mono">04 / 07</p>
+            <h3>Solution105</h3>
+            <p class="proj-type mono">Figma to responsive WordPress</p>
+            <p>Converted Figma designs into a responsive WordPress website, building dynamic services, case studies, blog, and contact pages with attention to pixel-accurate implementation and performance.</p>
+          </article>
+
+          <article class="proj" data-i="4">
+            <p class="proj-num mono">05 / 07</p>
+            <h3>Al Moallim</h3>
+            <p class="proj-type mono">Three international Shopify stores</p>
+            <p>Supported design, customization, and monthly maintenance across three international Shopify e-commerce websites with Arabic and English content, including homepage layouts, banners, multilingual content, responsiveness, and performance.</p>
+          </article>
+
+          <article class="proj" data-i="5">
+            <p class="proj-num mono">06 / 07</p>
+            <h3>Quality Patches</h3>
+            <p class="proj-type mono">WordPress website from scratch</p>
+            <p>Designed and developed a WordPress website from scratch; built product/category structures, dynamic pages, product inquiry and quote forms with file uploads, galleries, calls-to-action, and performance improvements.</p>
+          </article>
+
+          <article class="proj" data-i="6">
+            <p class="proj-num mono">07 / 07</p>
+            <h3>The Hive</h3>
+            <p class="proj-type mono">Official Wix website</p>
+            <p>Redesigned and developed the official Wix website from scratch, covering major pages, responsive layouts, contact/newsletter/booking forms, email automation, SEO structure, and performance optimization.</p>
+          </article>
+        </div>
+      </div>
+      <div class="work-progress" aria-hidden="true"><span></span></div>
+    </div>
+
+    <div class="more">
+      <p class="label mono rv">Additional Projects</p>
+      <div class="more-list">
+        <article class="more-item rv">
+          <span class="mono">A</span>
+          <h4>Symbios Online Shopping in Pakistan</h4>
+          <p>Installed WordPress alongside the OpenCart website and developed responsive blog and single-post page experiences.</p>
+        </article>
+        <article class="more-item rv">
+          <span class="mono">B</span>
+          <h4>Lani Coffee</h4>
+          <p>Customized a builder-based website toward custom HTML and custom theme development to improve control over SEO and site structure.</p>
+        </article>
+        <article class="more-item rv">
+          <span class="mono">C</span>
+          <h4>Home Care Assistance</h4>
+          <p>Performed technical SEO and page-speed optimization, content and heading updates, image optimization, internal linking, robots.txt and sitemap updates, Search Console fixes, 404/redirect cleanup, and responsive fixes across related websites.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= WHAT CAN I DO ================= -->
+  <section id="what" class="sheet caps-sec" data-theme="light">
+    <header class="sec-head">
+      <p class="label mono rv">(04) — What Can I Do</p>
+      <h2 class="sec-title split">Core capabilities</h2>
+    </header>
+    <ul class="caps">
+      <li class="cap tilt"><div class="t-in"><span class="mono">01</span><h3>Custom Website Development</h3><i>↗</i></div></li>
+      <li class="cap tilt"><div class="t-in"><span class="mono">02</span><h3>WordPress Development</h3><i>↗</i></div></li>
+      <li class="cap tilt"><div class="t-in"><span class="mono">03</span><h3>Shopify Development</h3><i>↗</i></div></li>
+      <li class="cap tilt"><div class="t-in"><span class="mono">04</span><h3>PHP Development</h3><i>↗</i></div></li>
+      <li class="cap tilt"><div class="t-in"><span class="mono">05</span><h3>Front-End Development</h3><i>↗</i></div></li>
+      <li class="cap tilt"><div class="t-in"><span class="mono">06</span><h3>E-Commerce Development</h3><i>↗</i></div></li>
+      <li class="cap tilt"><div class="t-in"><span class="mono">07</span><h3>Technical SEO</h3><i>↗</i></div></li>
+      <li class="cap tilt"><div class="t-in"><span class="mono">08</span><h3>Website Performance Optimization</h3><i>↗</i></div></li>
+      <li class="cap tilt"><div class="t-in"><span class="mono">09</span><h3>Website Migration</h3><i>↗</i></div></li>
+      <li class="cap tilt"><div class="t-in"><span class="mono">10</span><h3>Custom Dashboard Development</h3><i>↗</i></div></li>
+      <li class="cap tilt"><div class="t-in"><span class="mono">11</span><h3>Website Maintenance &amp; Troubleshooting</h3><i>↗</i></div></li>
+      <li class="cap tilt"><div class="t-in"><span class="mono">12</span><h3>AI-Assisted Website Development</h3><i>↗</i></div></li>
+    </ul>
+  </section>
+
+  <!-- ================= TOOLS ================= -->
+  <section id="tools" class="sheet tools-sec" data-theme="light">
+    <header class="sec-head">
+      <p class="label mono rv">(05) — Tools I Use</p>
+      <h2 class="sec-title split">Technical skills</h2>
+    </header>
+    <div class="tool-rows">
+      <div class="tool-row rv"><h3>Web Development</h3><ul class="chips"><li>PHP</li><li>Laravel</li><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>jQuery</li><li>Bootstrap</li><li>Responsive Web Development</li><li>Custom Web Development</li></ul></div>
+      <div class="tool-row rv"><h3>CMS &amp; E-Commerce</h3><ul class="chips"><li>WordPress</li><li>Shopify</li><li>Wix</li><li>Elementor</li><li>WooCommerce</li><li>Custom Themes</li><li>Plugin Customization</li><li>Shopify Theme Customization</li></ul></div>
+      <div class="tool-row rv"><h3>Backend &amp; Databases</h3><ul class="chips"><li>PHP</li><li>MySQL</li><li>MSSQL</li><li>SQL Databases</li><li>Custom Dashboards</li><li>Database-Driven Applications</li></ul></div>
+      <div class="tool-row rv"><h3>SEO &amp; Performance</h3><ul class="chips"><li>Technical SEO</li><li>On-Page SEO</li><li>Schema Markup</li><li>Structured Data</li><li>Core Web Vitals</li><li>Page-Speed Optimization</li><li>Caching</li><li>Sitemaps</li><li>robots.txt</li><li>Internal Linking</li><li>Search Console</li></ul></div>
+      <div class="tool-row rv"><h3>AI-Assisted Development</h3><ul class="chips"><li>Claude Code</li><li>OpenAI Codex</li><li>AI-Assisted Debugging</li><li>Rapid Prototyping</li><li>Development Workflow Optimization</li></ul></div>
+      <div class="tool-row rv"><h3>Security &amp; Maintenance</h3><ul class="chips"><li>Malware/Virus Scanning</li><li>Malware Removal</li><li>Website Maintenance</li><li>Troubleshooting</li><li>HTTPS Issues</li><li>Performance &amp; Security Optimization</li></ul></div>
+      <div class="tool-row rv"><h3>Content &amp; Local SEO</h3><ul class="chips"><li>Blog Posting</li><li>Content Updates</li><li>Google Business Profile (GMB) Setup</li><li>Banner/Content Management</li></ul></div>
+    </div>
+  </section>
+
+  <!-- ================= EDUCATION ================= -->
+  <section id="education" class="sheet edu-sec" data-theme="light">
+    <header class="sec-head">
+      <p class="label mono rv">(06) — Education</p>
+      <h2 class="sec-title split">Education</h2>
+    </header>
+    <ol class="jobs">
+      <li class="job">
+        <p class="job-date mono">2011-2014</p>
+        <div class="job-main">
+          <h3>Bachelors in Technology — Information Technology</h3>
+          <p class="job-org mono">University of Sindh — Pakistan</p>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+  <!-- ================= CONTACT ================= -->
+  <section id="contact" class="contact" data-theme="hero">
+    <div class="contact-copy">
+      <p class="label mono rv">(07) — Contact</p>
+      <h2 class="contact-title split">Let’s work <em>together.</em></h2>
+      <a class="contact-mail magnetic" href="mailto:zuhaibitianz@gmail.com">zuhaibitianz@gmail.com <span>↗</span></a>
+      <ul class="contact-list mono rv">
+        <li><a href="tel:+923062832744">+92 306 2832744</a></li>
+        <li><a href="https://www.linkedin.com/in/zuhaib-umrani" target="_blank" rel="noopener">linkedin.com/in/zuhaib-umrani</a></li>
+        <li>Karachi, Pakistan</li>
+      </ul>
+      <p class="contact-role rv">Zuhaib Abdul Wahid — Website Developer</p>
+    </div>
+    <div class="contact-char tilt" aria-hidden="true">
+      <div class="t-in"><span class="cc-floor"></span><img src="assets/character.png" alt="" loading="lazy"></div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot mono">
+  <span>© <span id="yr"></span> Zuhaib Abdul Wahid</span>
+  <span>Website Developer · Karachi, Pakistan</span>
+  <a href="#home" class="to-top">Back to top ↑</a>
+</footer>
+
+<script src="main.js" defer></script>
+</body>
+</html>
